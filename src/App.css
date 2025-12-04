@@ -1,0 +1,81 @@
+body {
+background: radial-gradient(circle at center, #021b33, #000814 70%);
+font-family: "Segoe UI", sans-serif;
+}
+
+/* Caja principal */
+.calculator {
+width: 340px;
+max-width: 90%;
+margin: 40px auto;
+padding: 20px;
+border-radius: 15px;
+background: rgba(10, 10, 10, 0.55);
+backdrop-filter: blur(10px);
+box-shadow: 0 0 15px rgba(0, 255, 180, 0.4),
+0 0 35px rgba(0, 255, 180, 0.2), 0 0 60px rgba(0, 255, 180, 0.1);
+border: 2px solid rgba(0, 255, 180, 0.5);
+}
+
+.title {
+text-align: center;
+color: #e0e9df;
+text-shadow: 0 0 10px #7c807b;
+margin-bottom: 20px;
+}
+
+/* Pantallas */
+.display {
+background: #2686e7;
+padding: 15px;
+color: #e9eee9;
+text-shadow: 0 0 10px #39ff14;
+border-radius: 10px;
+margin-bottom: 20px;
+border: 2px solid rgba(57, 255, 20, 0.4);
+}
+
+.time {
+font-size: 1.9em;
+text-align: center;
+margin: 12px 0;
+}
+
+/* Input del temporizador (CORREGIDO) */
+.display input {
+width: 90%;          /* ↓ ya no se sale */
+max-width: 250px;    /* ↓ límite para evitar desbordes */
+margin: 0 auto;      /* ↓ centrado correcto */
+display: block;      /* ↓ asegura el centrado */
+padding: 8px;
+border-radius: 8px;
+border: none;
+text-align: center;
+font-size: 1.3em;    /* ↓ un poco más grande y visible */
+margin-top: 5px;
+}
+
+/* Botones */
+.buttons {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 12px;
+}
+
+button {
+padding: 15px;
+font-size: 1.1em;
+border: none;
+border-radius: 12px;
+background: #111;
+color: #fff;
+cursor: pointer;
+box-shadow: 0 0 5px #00eaff, 0 0 15px #00eaff inset;
+transition: 0.2s;
+}
+
+button:hover {
+transform: scale(1.05);
+box-shadow: 0 0 10px #fff, 0 0 25px #fff inset;
+}
+

@@ -1,0 +1,17 @@
+:root {
+font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+line-height: 1.5;
+font-weight: 400;
+color: rgba(255, 255, 255, 0.87);
+}
+
+body {
+margin: 0;
+min-width: 320px;
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: flex-start; /* ← evita aplastar el cuadro */
+padding-top: 30px;        /* separación para que no se suba */
+background: none;         /* el fondo está en App.css */
+}
